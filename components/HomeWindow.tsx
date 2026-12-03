@@ -2,6 +2,7 @@
 
 import { RetroWindow } from "@/components/RetroWindow";
 import { profileBio, profileTags } from "@/components/profileContent";
+import { HighlightedText } from "@/components/HighlightedText";
 
 type HomeWindowProps = {
   isOpen: boolean;
@@ -66,7 +67,7 @@ export function HomeWindow({
             <p className="text-sm font-bold text-[#4f4f7f]">HCI Researcher · Product Manager · Seoul</p>
             {profileBio.map((paragraph) => (
               <p key={paragraph} className="mt-2 text-sm leading-5">
-                {paragraph}
+                <HighlightedText text={paragraph} />
               </p>
             ))}
             <div className="mt-3 border-t-2 border-[#c0c0c0] pt-3">
