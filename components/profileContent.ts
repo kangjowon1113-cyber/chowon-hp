@@ -5,9 +5,9 @@ export const profileHighlight = {
 } as const;
 
 export const profileBio = [
-  "I’m an HCI researcher based in Seoul. I study [[how AI tools shape what people come to value]], and [[how design can help them keep exploring what matters to them]].",
-  "Many AI tools quietly define what is desirable for people who are still figuring out what they want, from young adults exploring love, identity, and career to teams in workplaces where new AI tools are changing what good work looks like. A dating app, a career coach, or a mock interview tool each comes with its own idea of success, and people can start to take it on as their own. I’m interested in [[alternative use]], when people use these tools for purposes they weren’t designed for, and how it can open up room for people to explore their own values.",
-  "Beyond the screen, I find balance in music, experimenting in the kitchen, and collecting new perspectives through traveling the world.",
+  "I’m an HCI researcher based in Seoul. I study how AI tools shape what people come to value, and how design can help them keep exploring what matters to them.",
+  "Many AI tools quietly define what is desirable for people who are still figuring out what they want, especially young adults exploring love, identity, and career. A dating app, an AI career coach, or a mock interview tool each comes with its own idea of success, and people can start to take it on as their own. I’m interested in alternative use, when people use these tools for purposes they weren’t designed for, and how it can open up room for people to explore their own values.",
+  "Beyond the screen, I find balance in making music, experimenting in the kitchen, and traveling.",
 ] as const;
 
 /** Preserve the original candy-pop background and text color pairs. */
