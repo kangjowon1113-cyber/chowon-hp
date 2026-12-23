@@ -15,7 +15,7 @@ const publications: Publication[] = [
     venue: "DIS 2025",
     title: "Driving with Algorithms Beyond Gig Work: Investigating How Algorithmic Management Affects Workers’ Practices in an On-Demand Ride-Pooling Service",
     authors: ["Yongjae Sohn", "Daehyun Kwak", "Sehee Son", "Chowon Kang", "Youn-kyung Lim"],
-    citation: "ACM DIS 2025, pp. 2117–2129.",
+    citation: "ACM DIS 2025, pp. 2117–2129. Full paper.",
     href: "https://dl.acm.org/doi/10.1145/3715336.3735697",
     pdf: "/publications/driving-with-algorithms-2025.pdf",
   },
